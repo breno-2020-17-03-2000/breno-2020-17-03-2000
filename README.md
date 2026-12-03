@@ -100,8 +100,8 @@
   </tr>
    <td align="center">
       <h3>07 - plataforma-estudos-gamificada</h3>
-      <img src="https://img.shields.io/badge/Python-99.6%25-red?style=flat-square&logo=html5">
-      <img src="https://img.shields.io/badge/Dockerfile-0.4%25-blue?style=flat-square&logo=python">
+      <img src="https://img.shields.io/badge/Python-99.6%25-blue?style=flat-square&logo=python">
+      <img src="https://img.shields.io/badge/Dockerfile-0.4%25-blue?style=flat-square&logo=docker">
       <br>
       <a href="https://breno-2020-17-03-2000.github.io/plataforma-estudos-gamificada/">
         <img src="https://img.shields.io/badge/Visualizar-Projeto-green?style=flat-square">
