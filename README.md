@@ -98,9 +98,19 @@
       </a>
     </td>
   </tr>
+   <td align="center">
+      <h3>07 - plataforma-estudos-gamificada</h3>
+      <img src="https://img.shields.io/badge/Python-99.6%25-red?style=flat-square&logo=html5">
+      <img src="https://img.shields.io/badge/Dockerfile-0.4%25-blue?style=flat-square&logo=python">
+      <br>
+      <a href="https://breno-2020-17-03-2000.github.io/plataforma-estudos-gamificada/">
+        <img src="https://img.shields.io/badge/Visualizar-Projeto-green?style=flat-square">
+      </a>
+    </td>
+  </tr>
   <tr>
     <td align="center">
-      <h3>07 - LambdaSystem.hs</h3>
+      <h3>08 - LambdaSystem.hs</h3>
       <img src="https://img.shields.io/badge/Haskell-100%25-purple?style=flat-square&logo=haskell">
       <br>
       <a href="https://breno-2020-17-03-2000.github.io/LambdaSystem.hs/">
@@ -108,7 +118,7 @@
       </a>
     </td>
     <td align="center">
-      <h3>08 - projeto-dbz-szpc</h3>
+      <h3>09 - projeto-dbz-szpc</h3>
       <img src="https://img.shields.io/badge/HTML-54.3%25-red?style=flat-square&logo=html5">
       <img src="https://img.shields.io/badge/CSS-30.9%25-blue?style=flat-square&logo=css3">
       <img src="https://img.shields.io/badge/JavaScript-14.8%25-yellow?style=flat-square&logo=javascript">
@@ -116,11 +126,11 @@
       <a href="https://breno-2020-17-03-2000.github.io/projeto-dbz-szpc/">
         <img src="https://img.shields.io/badge/Visualizar-Projeto-green?style=flat-square">
       </a>
-    </td>
+    </td> 
   </tr>
   <tr>
     <td align="center">
-      <h3>09 - projeto-clone-yu-gi-oh</h3>
+      <h3>10 - projeto-clone-yu-gi-oh</h3>
       <img src="https://img.shields.io/badge/HTML-64.8%25-red?style=flat-square&logo=html5">
       <img src="https://img.shields.io/badge/CSS-27.6%25-blue?style=flat-square&logo=css3">
       <img src="https://img.shields.io/badge/JavaScript-7.6%25-yellow?style=flat-square&logo=javascript">
@@ -130,7 +140,7 @@
       </a>
     </td>
     <td align="center">
-      <h3>10 - portfolio-simplificado</h3>
+      <h3>11 - portfolio-simplificado</h3>
       <img src="https://img.shields.io/badge/HTML-54.8%25-red?style=flat-square&logo=html5">
       <img src="https://img.shields.io/badge/CSS-35.6%25-blue?style=flat-square&logo=css3">
       <img src="https://img.shields.io/badge/JavaScript-9.6%25-yellow?style=flat-square&logo=javascript">
@@ -142,7 +152,7 @@
   </tr>
   <tr>
     <td align="center">
-      <h3>11 - projeto-api-clima</h3>
+      <h3>12 - projeto-api-clima</h3>
       <img src="https://img.shields.io/badge/HTML-35.5%25-red?style=flat-square&logo=html5">
       <img src="https://img.shields.io/badge/CSS-34.6%25-blue?style=flat-square&logo=css3">
       <img src="https://img.shields.io/badge/JavaScript-29.9%25-yellow?style=flat-square&logo=javascript">
@@ -152,7 +162,7 @@
       </a>
     </td>
     <td align="center">
-      <h3>12 - projeto-pokedevs</h3>
+      <h3>13 - projeto-pokedevs</h3>
       <img src="https://img.shields.io/badge/HTML-67.8%25-red?style=flat-square&logo=html5">
       <img src="https://img.shields.io/badge/CSS-23.6%25-blue?style=flat-square&logo=css3">
       <img src="https://img.shields.io/badge/JavaScript-8.6%25-yellow?style=flat-square&logo=javascript">
@@ -164,7 +174,7 @@
   </tr>
   <tr>
     <td align="center">
-      <h3>13 - projeto-hod-szpc</h3>
+      <h3>14 - projeto-hod-szpc</h3>
       <img src="https://img.shields.io/badge/HTML-47.9%25-red?style=flat-square&logo=html5">
       <img src="https://img.shields.io/badge/JavaScript-27.3%25-yellow?style=flat-square&logo=javascript">
       <img src="https://img.shields.io/badge/CSS-24.8%25-blue?style=flat-square&logo=css3">
@@ -174,7 +184,7 @@
       </a>
     </td>
     <td align="center">
-      <h3>14 - projeto-xdevs-szpc</h3>
+      <h3>15 - projeto-xdevs-szpc</h3>
       <img src="https://img.shields.io/badge/HTML-60.5%25-red?style=flat-square&logo=html5">
       <img src="https://img.shields.io/badge/CSS-29.9%25-blue?style=flat-square&logo=css3">
       <img src="https://img.shields.io/badge/JavaScript-9.6%25-yellow?style=flat-square&logo=javascript">
@@ -186,7 +196,7 @@
   </tr>
   <tr>
     <td align="center">
-      <h3>15 - prolog_consultas_pacientes</h3>
+      <h3>16 - prolog_consultas_pacientes</h3>
       <img src="https://img.shields.io/badge/Prolog-100%25-orange?style=flat-square">
       <br>
       <a href="https://breno-2020-17-03-2000.github.io/prolog_consultas_pacientes/">
@@ -194,7 +204,7 @@
       </a>
     </td>
     <td align="center">
-      <h3>16 - projeto-gta</h3>
+      <h3>17 - projeto-gta</h3>
       <img src="https://img.shields.io/badge/CSS-56.8%25-blue?style=flat-square&logo=css3">
       <img src="https://img.shields.io/badge/HTML-33.0%25-red?style=flat-square&logo=html5">
       <img src="https://img.shields.io/badge/JavaScript-10.2%25-yellow?style=flat-square&logo=javascript">
@@ -206,7 +216,7 @@
   </tr>
   <tr>
     <td align="center">
-      <h3>17 - projeto-the-last-of-us</h3>
+      <h3>18 - projeto-the-last-of-us</h3>
       <img src="https://img.shields.io/badge/HTML-37.2%25-red?style=flat-square&logo=html5">
       <img src="https://img.shields.io/badge/CSS-36.6%25-blue?style=flat-square&logo=css3">
       <img src="https://img.shields.io/badge/JavaScript-18.8%25-yellow?style=flat-square&logo=javascript">
@@ -216,7 +226,7 @@
       </a>
     </td>
     <td align="center">
-      <h3>18 - projeto-one-piece-final</h3>
+      <h3>19 - projeto-one-piece-final</h3>
       <img src="https://img.shields.io/badge/HTML-48.0%25-red?style=flat-square&logo=html5">
       <img src="https://img.shields.io/badge/CSS-33.2%25-blue?style=flat-square&logo=css3">
       <img src="https://img.shields.io/badge/JavaScript-18.8%25-yellow?style=flat-square&logo=javascript">
@@ -228,7 +238,7 @@
   </tr>
   <tr>
     <td align="center">
-      <h3>19 - x-men-szpc</h3>
+      <h3>20 - x-men-szpc</h3>
       <img src="https://img.shields.io/badge/HTML-43.0%25-red?style=flat-square&logo=html5">
       <img src="https://img.shields.io/badge/JavaScript-31.8%25-yellow?style=flat-square&logo=javascript">
       <img src="https://img.shields.io/badge/CSS-25.2%25-blue?style=flat-square&logo=css3">
@@ -238,7 +248,7 @@
       </a>
     </td>
     <td align="center">
-      <h3>20 - projeto-listagem-pokemon</h3>
+      <h3>21 - projeto-listagem-pokemon</h3>
       <img src="https://img.shields.io/badge/HTML-58.0%25-red?style=flat-square&logo=html5">
       <img src="https://img.shields.io/badge/CSS-22.8%25-blue?style=flat-square&logo=css3">
       <img src="https://img.shields.io/badge/JavaScript-19.2%25-yellow?style=flat-square&logo=javascript">
