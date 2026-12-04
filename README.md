@@ -269,7 +269,7 @@
 
 ## 👨‍💻 Sobre Mim
 
-Sou estudante de Bacharelado em Sistemas de Informação, movido pela curiosidade e pelo desejo de transformar ideias em soluções digitais úteis. Tenho afinidade com desenvolvimento web e busco sempre conjugar boas práticas de código, usabilidade e desempenho nos projetos que desenvolvo. Aprendo por meio da prática: construo, erro, corrijo e aprimoro, e é nesse ciclo que consolido conhecimentos em HTML, CSS e JavaScript. Procuro uma oportunidade em que eu possa contribuir com soluções reais, colaborar em equipe, e continuar crescendo profissionalmente, trazendo comprometimento, atenção a detalhes e vontade constante de aprender.
+Sou estudante de Bacharelado em Sistemas de Informação, movido pela curiosidade e pelo desejo de transformar ideias em soluções digitais úteis. Tenho afinidade com desenvolvimento web e busco sempre conjugar boas práticas de código, usabilidade e desempenho nos projetos que desenvolvo. Aprendo por meio da prática; construo, erro, corrijo e aprimoro, e é nesse ciclo que consolido conhecimentos em HTML, CSS, JavaScript e diversas outras linguagens e ferramentas de desenvolvimento que vão desde o front-end até o back-end. Procuro uma oportunidade em que eu possa contribuir com soluções reais, colaborar em equipe, e continuar crescendo profissionalmente, trazendo comprometimento, atenção a detalhes e vontade constante de aprender.
 
 ---
 
