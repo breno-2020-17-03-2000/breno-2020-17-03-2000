@@ -14,7 +14,7 @@
   <img align="center" alt="Docker" height="35" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg">
   <img src="https://img.shields.io/badge/HTMX-0F172A?style=for-the-badge&logo=htmx&logoColor=white" alt="HTMX">
   <img src="https://img.shields.io/badge/django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="django">
-  <img src="https://img.shields.io/badge/n8n-1A1A1A?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n">
+  <img src="https://img.shields.io/badge/n8n-1A1A1A?style=for-the-badge&logo=apacheairflow&logoColor=white" alt="n8n">
   <img src="https://img.shields.io/badge/Prolog-100%25-orange?style=for-the-badge" alt="Prolog">
   <img src="https://img.shields.io/badge/NoSQL-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="NoSQL">
   <img src="https://img.shields.io/badge/OrientDB-D9534F?style=for-the-badge" alt="OrientDB">
